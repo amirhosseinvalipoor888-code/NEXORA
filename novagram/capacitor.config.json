@@ -1,0 +1,8 @@
+{
+  "appId": "ir.novagram.app",
+  "appName": "نوگرام",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
